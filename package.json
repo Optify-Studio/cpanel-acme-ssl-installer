@@ -1,0 +1,60 @@
+{
+  "name": "cpanel-acme-ssl-installer",
+  "version": "0.1.0",
+  "description": "Node.js CLI to issue Let's Encrypt SSL certificates and install them in cPanel shared hosting accounts",
+  "type": "module",
+  "bin": {
+    "cpanel-acme-ssl": "./src/index.js"
+  },
+  "homepage": "https://github.com/Optify-Studio/cpanel-acme-ssl-installer#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Optify-Studio/cpanel-acme-ssl-installer.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Optify-Studio/cpanel-acme-ssl-installer/issues"
+  },
+  "files": [
+    "src"
+  ],
+  "scripts": {
+    "start": "node ./src/index.js",
+    "check": "node --check ./src/index.js && node --check ./src/acme.js && node --check ./src/cpanel.js && node --check ./src/utils.js && node --check ./src/accounts.js",
+    "test": "npm run check",
+    "prepublishOnly": "npm run check"
+  },
+  "keywords": [
+    "acme",
+    "certificate",
+    "cli",
+    "cpanel",
+    "letsencrypt",
+    "ssl",
+    "tls",
+    "shared-hosting",
+    "web-hosting",
+    "hosting-automation",
+    "certificate-management",
+    "wildcard-ssl",
+    "dns-01",
+    "http-01",
+    "autossl",
+    "nodejs"
+  ],
+  "author": {
+    "name": "Musab Hussain",
+    "email": "info@optify.studio"
+  },
+  "contributors": [
+    "Optify Studio"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.17"
+  },
+  "dependencies": {
+    "acme-client": "^5.4.0",
+    "picocolors": "^1.1.1",
+    "prompts": "^2.4.2"
+  }
+}
